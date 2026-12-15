@@ -1,0 +1,12 @@
+{
+  "name": "scorelab",
+  "version": "2.0.0",
+  "description": "Browser-native 88-key MIDI and piano pentagram transcription and engraving workstation.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test"
+  }
+}
