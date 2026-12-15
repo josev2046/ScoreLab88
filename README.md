@@ -5,7 +5,7 @@ A browser-native, zero-build transcription and engraving workstation by
 the on-screen 88-key piano or your computer keyboard, and ScoreLab engraves what
 you play as a piano score you can print or export.
 
-Live: https://josev2046.github.io/ScoreLab/
+Live: josev2046.github.io/ScoreLab88/
 
 ## Features
 
